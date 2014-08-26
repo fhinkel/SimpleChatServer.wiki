@@ -1,4 +1,6 @@
 # Install the Plugin
+![Install the Node.js plugin](https://github.com/julialpz/SimpleChatServer/blob/master/img/wiki/install_nodejs_plugin.png)
+
 1. Open the setting [File > Settings...]
 2. In the left-hand column find "Plugins" under "IDE Settings"
 3. Find the button "Install JetBrains Plugins..." at the bottom and click on it
@@ -7,6 +9,8 @@
 6. After the installation is finished, restart IntelliJ
 
 # Run the Application
+![Configurations for running the application](https://github.com/julialpz/SimpleChatServer/blob/master/img/wiki/debug_configurations.png)
+
 1. Find the dropdown menu in the toolbar at the top, next to the green (or greyed out) "Run" button
 2. Choose "Edit configurations..."
 3. In the left-hand column under "Node.js" choose "server.js"
