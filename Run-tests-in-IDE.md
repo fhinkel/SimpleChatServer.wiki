@@ -1,3 +1,5 @@
+![Configurations for running tests](https://github.com/julialpz/SimpleChatServer/blob/master/img/wiki/tests_config.png)
+
 1. Find the dropdown menu in the toolbar at the top, next to the green (or greyed out) "Run" button
 2. Choose "Edit configurations..."
 3. In the left-hand column click on the green "+" icon ("Add new configuration") and choose "Mocha"
