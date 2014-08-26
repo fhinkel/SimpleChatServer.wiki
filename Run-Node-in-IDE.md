@@ -5,3 +5,14 @@
 4. Search for "nodejs"
 5. Choose the correct plugin (there should only be one displayed) and click on "Install Plugin" in the right-hand column
 6. After the installation is finished, restart IntelliJ
+
+# Run the Application
+1. Find the dropdown menu in the toolbar at the top, next to the green (or greyed out) "Run" button
+2. Choose "Edit configurations..."
+3. In the left-hand column under "Node.js" choose "server.js"
+4. Under "Working directory" choose the project directory (should be something like "_Path to the directory_/SimpleChatServer")
+5. Under "JavaScript file" choose "js/server.js"
+6. Apply changes
+7. Now you should be able to choose "server.js" in the dropdown menu and click the run button. The console at the bottom should display the "Server running at ..." message and you cann call the server in your browser.
+
+NOTE: It is possible, that you have to change the path under "Node interpreter". If node is not running for you by now, check the correct path for the interpreter by entereing "which node" in the console. If that is not working for you, try "which nodejs".
