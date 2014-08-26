@@ -1,6 +1,6 @@
 1. Find the dropdown menu in the toolbar at the top, next to the green (or greyed out) "Run" button
 2. Choose "Edit configurations..."
-3. In the left-hand click on the green "+" icon ("Add new configuration") and choose "Mocha"
+3. In the left-hand column click on the green "+" icon ("Add new configuration") and choose "Mocha"
 4. Give it an name (e. g. "Tests")
 5. Under "Test directory" choose the directory "tests" in your project folder (should be something like "_Path to the directory_/SimpleChatServer/tests")
 6. Apply changes
