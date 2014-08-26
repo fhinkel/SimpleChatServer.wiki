@@ -18,7 +18,7 @@ To affect the remote repository also, we should use `revert`. In order to revers
 
 Ex: `git revert HEAD` // the `revert` command will create a new node from where HEAD is.
 
-You can see the effects for revert command in the image below.
+You can see the effects for the `revert` command in the image below.
 ![](https://github.com/aysebilgegunduz/SimpleChatServer/blob/master/imagesForWiki/revert1.png)
 
 The difference between `revert` and `reset` is `reset` will delete your old commit but revert will create a fresh node and undo the changes from your old commit.
