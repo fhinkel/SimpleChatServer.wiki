@@ -15,6 +15,7 @@ http.createServer(function (req, res) {
         var img = fs.readFileSync('../images/favicon.ico');   //read file from local directory
         res.writeHead(200, {'Content-Type': 'image/x-icon'}); //write header file
         res.end(img, 'binary');  //send image as response
-    }```
+    }
+```
 
 # Mit Express
