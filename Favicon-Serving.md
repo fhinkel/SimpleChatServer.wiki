@@ -16,6 +16,7 @@ http.createServer(function (req, res) {
         res.writeHead(200, {'Content-Type': 'image/x-icon'}); //write header file
         res.end(img, 'binary');  //send image as response
     }
+}).listen(1337, '127.0.0.1');
 ```
 
 # Mit Express
